@@ -19,7 +19,7 @@ tags:
   - "topical steroid withdrawal"
 lang: ms
 datePublished: 2026-12-02
-medicallyReviewed: false
+medicallyReviewed: true
 heroImage: ../../assets/images/portraits/dr-kartini-farah-rahim-at-desk.jpg
 heroAlt: "Dr Kartini Farah Rahim duduk di meja kliniknya dengan stetoskop"
 faqs:

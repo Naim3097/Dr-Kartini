@@ -19,7 +19,7 @@ tags:
   - "dermatitis atopik"
 lang: ms
 datePublished: 2026-12-02
-medicallyReviewed: false
+medicallyReviewed: true
 heroImage: ../../assets/images/clinical/childrens-skin-care-dr-kartini.jpg
 heroAlt: "Dr Kartini Farah Rahim memasang balutan wet wrap pada kaki seorang kanak-kanak yang menghidap ekzema"
 faqs:

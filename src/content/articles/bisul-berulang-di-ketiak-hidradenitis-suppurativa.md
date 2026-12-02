@@ -20,7 +20,7 @@ tags:
   - "penyakit kulit"
 lang: ms
 datePublished: 2026-12-02
-medicallyReviewed: false
+medicallyReviewed: true
 heroImage: ../../assets/images/portraits/dr-kartini-farah-rahim-arms-crossed.jpg
 heroAlt: "Dr Kartini Farah Rahim, Pakar Perunding Dermatologi"
 faqs:

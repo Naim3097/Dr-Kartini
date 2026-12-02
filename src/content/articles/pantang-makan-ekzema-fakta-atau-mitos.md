@@ -20,7 +20,7 @@ tags:
   - "diet ekzema"
 lang: ms
 datePublished: 2026-12-02
-medicallyReviewed: false
+medicallyReviewed: true
 heroImage: ../../assets/images/portraits/dr-kartini-farah-rahim-baju-kurung-stethoscope.jpg
 heroAlt: "Dr Kartini Farah Rahim berbaju kurung biru dengan stetoskop"
 faqs:

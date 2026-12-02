@@ -38,7 +38,7 @@ npm run icons        # regenerate PNG and ICO icons from public/favicon.svg
 
    | Variable | Purpose |
    |---|---|
-   | `PUBLIC_GA4_ID` | Google Analytics 4 measurement ID. Enables tracking of WhatsApp, phone, appointment and enquiry clicks. |
+   | `PUBLIC_GA4_ID` | Leave empty. Google Analytics is set up inside the Google Tag Manager container (see Conversion tracking), and setting this as well would add a second Google tag to every page. |
    | `PUBLIC_GOOGLE_SITE_VERIFICATION` | Google Search Console HTML-tag token (the `content` value only). |
    | `PUBLIC_BING_SITE_VERIFICATION` | Bing Webmaster Tools token. |
    | `PUBLIC_FORM_ENDPOINT` | Form backend URL, for example Formspree. If empty, the enquiry form opens WhatsApp instead. |
@@ -166,7 +166,8 @@ When you change a static page (for example About or Appointments) in a meaningfu
 - Question-style headings, key-fact tables, FAQs, cited sources, author and reviewer bylines, and published and reviewed dates.
 
 ### Conversion tracking
-- WhatsApp, phone, email, appointment and adoption clicks, video plays and enquiry submissions push `dataLayer` events, and go to GA4 when `PUBLIC_GA4_ID` is set.
+- The Google Tag Manager container `GTM-T6JQ3FW5` loads at the top of every page's `<head>` (`src/layouts/BaseLayout.astro`). Set up Google Analytics and any other tags inside the container.
+- WhatsApp, phone, email, appointment and adoption clicks, video plays and enquiry submissions push `dataLayer` events that Tag Manager can use as triggers: `whatsapp_click`, `phone_click`, `email_click`, `appointment_cta`, `adoption_whatsapp`, `press_whatsapp`, `press_email`, `video_play` and `enquiry_submit`.
 - The enquiry form asks "How did you hear about Dr Kartini?".
 - Pre-filled WhatsApp messages include the page they were sent from.
 
